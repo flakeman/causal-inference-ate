@@ -1,0 +1,21 @@
+{
+  "randomized": {
+    "ATE": 3.0,
+    "naive": 3.0,
+    "bias": 0.0
+  },
+  "confounded_zero_ate": {
+    "ATE": 0.0,
+    "naive": 4.0,
+    "bias": 4.0
+  },
+  "sign_reversal": {
+    "ATE": -2.0,
+    "naive": 3.0,
+    "bias": 5.0
+  },
+  "monte_carlo_ignorable": {
+    "N": 10000,
+    "max_error": 7.105427357601002e-15
+  }
+}
